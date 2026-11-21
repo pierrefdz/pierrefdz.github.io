@@ -1,0 +1,7 @@
+@article{sander2026textseal2,
+  title={TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races},
+  author={Sander, Tom and Fernandez, Pierre and Gat, Itai and Bao, Haiming and Shi, Jiaxin and Park, Jason and Lacatusu, Valeriu and Rebuffi, Sylvestre-Alvise and Chang, Hongyan and Elsahar, Hady and Sou{\v{c}}ek, Tom{\'a}{\v{s}} and Tran, Tuan and Parimi, Surya and Mourachko, Alexandre},
+  journal={arXiv preprint arXiv:2610.40613},
+  year={2026},
+  url={https://arxiv.org/abs/2610.40613}
+}
