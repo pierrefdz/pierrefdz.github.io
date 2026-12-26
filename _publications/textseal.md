@@ -53,3 +53,4 @@ Beyond its use for provenance detection, TextSeal is also "radioactive": its wat
 - [`Code`]({{ page.code }})
 - [`PDF`]({{ page.pdf }})
 - [`BibTeX`]({{ page.bib }})
+- [`Slides`](/assets/slides/textseal_1_2.html)

@@ -54,3 +54,4 @@ At equal output diversity, TextSeal2 detects 8 to 22 percentage points more 100-
 - [`Code`]({{ page.code }})
 - [`PDF`]({{ page.pdf }})
 - [`BibTeX`]({{ page.bib }})
+- [`Slides`](/assets/slides/textseal_1_2.html)
