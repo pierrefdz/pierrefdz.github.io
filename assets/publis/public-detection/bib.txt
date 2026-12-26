@@ -1,0 +1,7 @@
+@article{milis2026could,
+  title={Could LLM Watermark Detection be Public?},
+  author={Milis, Georgios and Sander, Tom and Sou{\v{c}}ek, Tom{\'a}{\v{s}} and Huang, Heng and Fernandez, Pierre},
+  journal={arXiv preprint arXiv:2610.12106},
+  year={2026},
+  url={https://arxiv.org/abs/2610.12106}
+}
